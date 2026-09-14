@@ -22,8 +22,9 @@ the visual build reference for the Oracle APEX app below, not the app itself).
 | `sql/04_etl_package.sql` | `PKG_OASIS_CLUSTER_ETL` — nightly multi-DB pull with per-hospital fault isolation |
 | `sql/05_reporting_views.sql` | The views every APEX region reads from |
 | `sql/06_sample_data.sql` | Seed data (4 qualified clusters / 27 hospitals + 2 sub-threshold) to demo immediately |
-| `apex/BUILD_GUIDE.md` | Page-by-page Oracle APEX build spec (Redwood theme, regions, charts, dynamic actions) |
-| `apex/region_queries.sql` | Copy-paste SQL source for every region in the build guide |
+| `apex/BUILD_GUIDE.md` | Page-by-page Oracle APEX build spec (Redwood theme, regions, charts, dynamic actions) — the "why" |
+| `apex/CLICK_BY_CLICK_SETUP.md` | **Start here to actually build it** — an in-order App Builder checklist, no prior APEX experience assumed |
+| `apex/region_queries.sql` | Copy-paste SQL source for every region, numbered §1–§10, referenced throughout the checklist |
 
 ## Quick start
 
