@@ -25,6 +25,7 @@ the visual build reference for the Oracle APEX app below, not the app itself).
 | `apex/BUILD_GUIDE.md` | Page-by-page Oracle APEX build spec (Redwood theme, regions, charts, dynamic actions) — the "why" |
 | `apex/CLICK_BY_CLICK_SETUP.md` | **Start here to actually build it** — an in-order App Builder checklist, no prior APEX experience assumed |
 | `apex/region_queries.sql` | Copy-paste SQL source for every region, numbered §1–§10, referenced throughout the checklist |
+| `.claude/skills/ui-ux-design/` | Claude Code skill: Oasis UI/UX design rules (Redwood tokens, patient-safety UX, accessibility, RTL) and a scored review checklist |
 
 ## Quick start
 
